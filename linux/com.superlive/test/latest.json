@@ -12,6 +12,6 @@
       "browser_download_url": "https://build.nadaiptv.com/updates/linux/com.superlive/test/nada-agent-1.18-test.sig"
     }
   ],
-  "sira": 14,
-  "sig": "6ad34d190c92c8947bae9a090ca95a6c21dfa8804feca8677c56cfee1e069066b617253e784df03f8cbe621e954d0b0987b52035cb668802b85e5cf1c759e309"
+  "sira": 15,
+  "sig": "9e6cba97c44bec05c5d97db6dd1642f2e205b819c175c00de2d3affb1dcfdaf235e515710495645d60ede94bde4bdbc6704c663f45a4c75672b282350a029106"
 }
