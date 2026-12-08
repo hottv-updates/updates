@@ -1,0 +1,17 @@
+{
+  "version_code": 118642,
+  "version_name": "1.18.642",
+  "apk_url": "https://build.nadaiptv.com/apks/production/com.vodpp.tv-production.apk",
+  "dm_url": "https://build.nadaiptv.com/apks/production/com.vodpp.tv-production.dm",
+  "force_update": true,
+  "release_notes": "",
+  "published_at": "2026-12-08T21:59:12.470Z",
+  "pd": [
+    "aHR0cHM6Ly9hcGkubmFkYWlwdHYuY29t",
+    "aHR0cHM6Ly8xMjguMTQwLjEwLjI1NA=="
+  ],
+  "au": "aHR0cDovL2hvdGFwaS5qYWJhLnR2OjgwODkvYXBpL3RoaXJkcGFydHkvYXV0aC1kZXZpY2U=",
+  "enc": "qWk7npZz+BpYWy2f61eXL803WP4uNDtZ2i9nQxPf2XQpAAY7yQc0LaWKrY6rW3q//9M+yGdRG6Ajrc8DLGndY36RTi9mWyPT9sY1LEYEksC2OoIaihR55pbLqGYjEmvQ4mjKUjX2Vp54NdIzqonDIK9w+pQY4vIvH9el9akopCYuT2Sf6u1Zene6bdDZLBpLjcgwYcFty6dJ/loAjfzYyFLr/nennrhwotQU",
+  "enc2": "suF74ouT0ml5vP+e486DNK9qK9gRpmfInTcncd1D9+NjZqRb6rmtPCDRj8jeSnpB+szvw1s3+/oHpczUEeF7RoAkxWaJbzF+UW73Fe5jhFrgDwkX6WZzxNWL9m9cYhGDIHfrqKBojeVVmk4tvecZL+V3THWTaFGxUIgld0ty2BxtA1NeNjOliMTTtMtVqWxETGpuPcJisjaoiapSuioiBa33AO1TFVkJvYo1njVmz1uQlvgYzbK09/UO4HPQqLo7ki5s2T4QOOn5c6JEmk1/vANZfiNGRXcPPAhmVaLmGV1sv9jJSlE4w3G7NBA5s5csnGDKQjjknQNkS8g+h7JONNB12Z8Y0mUFc2M62zTZW+WUVLxOtNJ7SW1iP4xN",
+  "sig2": "xJuEHq/SLFgK7ImAdq8qQUttrqWwJ4bx1r1M11jq836LiZOs5dB6vPsiDeL6Zb8LZHNaO8W2u7722a2vuFTw7A=="
+}
