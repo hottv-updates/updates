@@ -1,0 +1,18 @@
+{
+  "version_code": 118750,
+  "version_name": "1.18.750",
+  "apk_url": "https://build.nadaiptv.com/apks/production/com.nadatv-production.apk",
+  "dm_url": "https://build.nadaiptv.com/apks/production/com.nadatv-production.dm",
+  "force_update": true,
+  "release_notes": "",
+  "published_at": "2026-12-20T16:14:38.959Z",
+  "pd": [
+    "aHR0cHM6Ly9hcGkubmFkYWlwdHYuY29t",
+    "aHR0cHM6Ly8xMjguMTQwLjEwLjI1NA=="
+  ],
+  "au": "aHR0cDovL2hvdGFwaS5qYWJhLnR2OjgwODkvYXBpL3RoaXJkcGFydHkvYXV0aC1kZXZpY2U=",
+  "enc": "kVUw+BeR5D/PSTTEQG5hsaz1Pmu6UUv63vOk37vOcb/kLHKfN5ttTGfXzMBAcj8BxslUeQZhbmWER+PKZpsrEm6y0moLmIq6Pl+noEvoWwF1H5KV5lo9DBp0DtxiwupdgzQqq78ou6mQnCF/fIFRN0dsKnauJh7BoSdM5kAtstrksYMzN2FsNdxhioOK35+DpmVAy0NzI0iZZX/nXdRKYij0LDn/hrSOMFm8",
+  "install_mode": "session_dm",
+  "enc2": "oQbbXAo1ZgrM1sRv/fef1G2ChHS+YRElMo8lSB/OF04I6D77HjolqOMt4RJuJYFtavMYn9w5VCeSO+pM7gDMf9edcyQV1RbVJOWYEKmCcVxNc/BihBnf9bdweXLe7VdQSSD2VIhtyV65N1YGqRc9CK/JascwGq5aIl2ZzCsaqd4aoUVEPDAlqY52uGLbRj6U+rxcczY6oVQF2W3RCJm37YnYFvnObiqLpiL1d16/pSGfrtC9pYA+gCcm+/ouc3fN0tA1z9d/JFfc59q8WHhaWn4CEPPCmp42HEFYeLE+MjYme5bF6o4V+GdfFL9da9ZAWSWHSf9FoKuM1QPJxyhWuUTaaPpKmvEycn0tBic4+vyXKDg7LfpefBq07mSQ",
+  "sig2": "TVWuKY03nhuLfg3AKgfCQCx1RFNfOR9VYXbVT2dd9aMr9qfb13OiAHLg6cRkIlUhHpocEyijSg2t53hTwJIrzQ=="
+}
