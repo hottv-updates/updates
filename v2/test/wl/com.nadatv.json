@@ -1,18 +1,18 @@
 {
-  "version_code": 118743,
-  "version_name": "1.18.743",
+  "version_code": 118751,
+  "version_name": "1.18.751",
   "apk_url": "https://build.nadaiptv.com/apks/test/com.nadatv-test.apk",
   "dm_url": "https://build.nadaiptv.com/apks/test/com.nadatv-test.dm",
   "force_update": true,
   "release_notes": "",
-  "published_at": "2026-12-19T13:40:28.004Z",
+  "published_at": "2026-12-20T16:03:39.872Z",
   "pd": [
     "aHR0cHM6Ly9hcGkubmFkYWlwdHYuY29t",
     "aHR0cHM6Ly8xMjguMTQwLjEwLjI1NA=="
   ],
   "au": "aHR0cDovL2hvdGFwaS5qYWJhLnR2OjgwODkvYXBpL3RoaXJkcGFydHkvYXV0aC1kZXZpY2U=",
-  "enc": "9g3OCT3u4Gac1ugPNNsD3/Q+rwt7tOcMJ4Y8gE9p8lZ2ugUH31GjKIivp5Y/CEBj+V9LCMg0oQqJtgTc0YdbzC9OIlBfzBvBRwhnT3cxIMC6zfVSLZ69mbyGkBQe0lrmRD9fRfEqswQ7HbDOtCAdT5KkINIa3v5JcuFTMUH1rlKpS5MRxBUlYXag0iauPBgIOG12suRlyyHCsn8PtoeXSv2lfsdyhzyRMuPi",
+  "enc": "ZkWKB/haDKfOf76V+oIVurrpCI0Ab6DTntR0BjyDdIQNLqUZhny96i0bE6QMkXLsocpDkZK/WpHaZ6LWz9/bwec23fQUkbq6tQOEnHAFCLunpiouy3YsxpKGVa0aTLE3EtaiyolI4ZpvKZOrttgupKoef6CT70bIFMTg/XoRI9L+Ixn2qFYPtkQZ8vERY8ShpYY+WXN0qvlPmTjTCK/FsU5Bau4cc6XOrgJ6",
   "install_mode": "session_dm",
-  "enc2": "sIW57eEcU0HHZYt476cZc73xIKx3qCw/qsBk6qsdnGvOdbGc6QYfSTwdJPswroOFYObKL+LT7CT6aixK2nIuGS8n178oeZKCTNP4ahDjrdbwZrrK+/bsHpHhZDki4wVVVdXB+im01TE6jRIeuPEbf4u4k/9scB9HXGvZXi/V3jWoxpoRXouclJ3zdo9CS37qaBNqdq5L93C4KJMOAtxxUoLpni4DkD5SBmi1p62gHsEdOV89B/4lz7xYOeL26k2cn62oN/C0579LL1swor1h84tatzwkmhQmZOgfiejbiFSaGOlDPt8lZmrHmhOa9tJc3MnASrw85vZqHO8m6qhaPPPyb4WGCSlev6iKHcgBQe9PY7ccccnLpwDOnAeb",
-  "sig2": "uKVCivC24o+8lBkWxDu+cOIinkz5Naa+qvQzgENuUmjL7GzEVsKuUFJ0KAORHxL5NOkuRAlh6Dq+UOgiHvBTQw=="
+  "enc2": "9N5Gs/fS0eFo/+WGknw/DEhXI/DsdSIzrVGepjrgIoKI60OdOIc4y0eaejg9khFhjR0AWETSFvhBzzqVxQIPpmTo7s4Pl4g04VZWzNCjola/IYToHo85nQ45o1lKNTEdPVYiAG1K31C0q2D7Czr/hRjSxV+ecQyq2VawMUkYUjQOh7dcolc0yOPjAwSQXQ5tXOaLZkPyCO14HObvQuIvVMEYPbmnWdmUajwGbmxyqWGa0O5hFFGS5Tveq7+SpOO6FS9DF9EYv80WVWkWVPmeeEz42Xi3Lxk2RifudQD/I+VsVOQTRPUHB+GExlfJsjf9SxcP8mEtMZM4Yg27LlqZNvLX4FYaD8Nd8F8PpbF6FLIMhJiawzUJabI3uI2a",
+  "sig2": "euflmpyqgu3sPP52KX5M8KeGJXGhHcxZEcQoHq0LfGxmHmYKIjk2YJt1orOYUTETVpbrsB7quWYsqoqsbTPHpQ=="
 }
