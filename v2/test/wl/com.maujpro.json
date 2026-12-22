@@ -1,0 +1,18 @@
+{
+  "version_code": 118755,
+  "version_name": "1.18.755",
+  "apk_url": "https://build.nadaiptv.com/apks/test/com.maujpro-test.apk",
+  "dm_url": "https://build.nadaiptv.com/apks/test/com.maujpro-test.dm",
+  "force_update": true,
+  "release_notes": "",
+  "published_at": "2026-12-22T17:59:22.224Z",
+  "pd": [
+    "aHR0cHM6Ly9hcGkubmFkYWlwdHYuY29t",
+    "aHR0cHM6Ly8xMjguMTQwLjEwLjI1NA=="
+  ],
+  "au": "aHR0cDovL2hvdGFwaS5qYWJhLnR2OjgwODkvYXBpL3RoaXJkcGFydHkvYXV0aC1kZXZpY2U=",
+  "enc": "AruKOI8MKrqCrhWpeuluv0RP0wS06oOQPOIRaRRtkGVss/05NgUD7h1CQJleQFJ+ehNwTX4ZAT5jnyD+Ds266gAGMhDUKZgIj4K2B+MD19/mlRcs0sfP4uHjcN8YGmI6is8SPO0pgWXw3Zpch17s4jGlokxQiztvEHtdXywLzKGvEfkzQig5IZvGD+zXzmdbO+vq/hKCqwzP9kx1iI+yC0Ko4+R2uvppvg/H",
+  "install_mode": "session_dm",
+  "enc2": "ObxNQqgtL/rBTYnayVsgUiNZ4aoVvsghEOeOJHr91EG0ihX2NG0vaN8OParflbSAQZ/Y3VTsjX88uWLNoCAB3904I4LA1nDj00mvLCIXpTn0vz5UD0oOpRJpFgvnsNhg9iDxIH7N0Eqki7MkqXqJB6rmB79lOz2QiPDnXvVwodF/L3Ecmt/ifHo6VpgMtGGKAWmS6fY1Fct36qBAKEll8lS183Tl3HZUnKzC1aMzkUanl9rG9Q3WJgPwJeSw8s6u2RnmWI7+nBJRkTXfIKPeGCPacmfjDHhpTAOji2p8SMMW/Bb9RaHz68M8ch6aSDD3721Uln+xy6ZVT26sjeAXKZpB6O0A5JZRV0ikcx+/bYPTY4pYAIX0NXncnVVm",
+  "sig2": "QJ3tScFFNPUFn1bt/Zr44kDwT5hj7O1v/tEiRP+5kpODzJT9KvOmlDZ4hLeGRI/095Auy9W6cCU73Z+7ObpzOA=="
+}
