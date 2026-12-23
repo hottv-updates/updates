@@ -3,16 +3,16 @@
   "version_name": "1.18.755",
   "apk_url": "https://build.nadaiptv.com/apks/test/com.maujpro-test.apk",
   "dm_url": "https://build.nadaiptv.com/apks/test/com.maujpro-test.dm",
-  "force_update": true,
+  "force_update": false,
   "release_notes": "",
   "published_at": "2026-12-22T17:59:22.224Z",
   "pd": [
+    "aHR0cHM6Ly9tYXVqcHJvLWFwaS5uYWRhaXB0di5jb20=",
     "aHR0cHM6Ly9hcGkubmFkYWlwdHYuY29t",
     "aHR0cHM6Ly8xMjguMTQwLjEwLjI1NA=="
   ],
   "au": "aHR0cDovL2hvdGFwaS5qYWJhLnR2OjgwODkvYXBpL3RoaXJkcGFydHkvYXV0aC1kZXZpY2U=",
-  "enc": "AruKOI8MKrqCrhWpeuluv0RP0wS06oOQPOIRaRRtkGVss/05NgUD7h1CQJleQFJ+ehNwTX4ZAT5jnyD+Ds266gAGMhDUKZgIj4K2B+MD19/mlRcs0sfP4uHjcN8YGmI6is8SPO0pgWXw3Zpch17s4jGlokxQiztvEHtdXywLzKGvEfkzQig5IZvGD+zXzmdbO+vq/hKCqwzP9kx1iI+yC0Ko4+R2uvppvg/H",
-  "install_mode": "session_dm",
-  "enc2": "ObxNQqgtL/rBTYnayVsgUiNZ4aoVvsghEOeOJHr91EG0ihX2NG0vaN8OParflbSAQZ/Y3VTsjX88uWLNoCAB3904I4LA1nDj00mvLCIXpTn0vz5UD0oOpRJpFgvnsNhg9iDxIH7N0Eqki7MkqXqJB6rmB79lOz2QiPDnXvVwodF/L3Ecmt/ifHo6VpgMtGGKAWmS6fY1Fct36qBAKEll8lS183Tl3HZUnKzC1aMzkUanl9rG9Q3WJgPwJeSw8s6u2RnmWI7+nBJRkTXfIKPeGCPacmfjDHhpTAOji2p8SMMW/Bb9RaHz68M8ch6aSDD3721Uln+xy6ZVT26sjeAXKZpB6O0A5JZRV0ikcx+/bYPTY4pYAIX0NXncnVVm",
-  "sig2": "QJ3tScFFNPUFn1bt/Zr44kDwT5hj7O1v/tEiRP+5kpODzJT9KvOmlDZ4hLeGRI/095Auy9W6cCU73Z+7ObpzOA=="
+  "enc": "2YNkLY4ngVBd1bJDswbVECgShsPpNdB3Ma8jyQsSdtKyHUpGB80zJ6UYmdO4NN9oAyXISl1z506suATMeqvsgCywLjUwppLXuEv5A+vAk/rPzakdKrWUNIQF+2AaKHdct/iZYEyzAILeEgUy4/mt4fH422/5UkVfUxn2eeCK/GU780VXPytGhG0ihMIblbJWaRMtsMGNOcDve6JJkS9sWROjQ8O+Kpvyml5vo2wciI6lBMPHHm3LNz7TS34h+yGu1BLA20SNULw5HCIXPSQ=",
+  "enc2": "J1CSav7J+Y3y+sYW8rkAdfbgzMr8nW4CMxQgxJxK/nmq7Io9L1d8qGjFC3w6ZBNOUbL7i/Dwb7ZUs+zXAn+7bYurhe3uwe2KaO35wDo903zgw/HtzvtN5itS1doUElzP8MLjDHRUjgdraDSS38B7J6gO8m2jguSrjKEhK3Xruy+ir6CtrrCaZyVeXk1IY4AvnHksGv3hu1fYLArMzdYoVs7Gn+btUGpMSWsj3pb8QTxtA5Kgo0cf5lFiMUFmiK7+LACvOG0enVC/WKwjHI+BBHe4khHu7/TOkpXG10tbmhnroEvRIt4ZrAYpQpHVASK6037se2oP5yZw9hwDN091ABlTLTVVZIXOm3trIDCC13shmom81e1gtMdd9BfPLOShFgsmDtG4tyx/+iiPLzTd78gfY8HxDkx5biIhd1sKe0s=",
+  "sig2": "0XxsoE38cValRSRlhck0RvOyxHHxl8VQsKQ03GRdqSD3gToq8Je1qSk/h/xx71Ocp/864YoVVPB4DPtpwKqdfg=="
 }
